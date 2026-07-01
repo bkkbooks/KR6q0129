@@ -1,0 +1,108 @@
+canonical_identifier: bkk:krp/KR6q0129/X/v1
+canonical_location: https://kanripo.org/bkk/KR6q0129/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 寶鏡三昧本義
+  identifiers:
+    krp: KR6q0129
+    cbeta: X63n1237
+    cbeta_old_id: X63n1237
+    authorityid: CA0000250
+    json_key: X1237
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X63/X63n1237.xml
+    old_id: X63n1237
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6q0129_000-X.yaml, hash: 'sha256:62215a79c0715b7bd1992bec7ea5315319d5c65c677308de37e3953f94c02494'}
+  - {seq: 1, filename: KR6q0129_001-X.yaml, hash: 'sha256:a234aefe7d201f6eb005e493d55e08cf23101f558d874aa93f8f603bb2e846d6'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6q0129_000-X.markers.yaml, hash: 'sha256:66f9114e2e6cf9432687f863e4b3b9bbe21732a02d2af97708b00630f62d9180'}
+  - {seq: 1, role: markers, filename: assets/KR6q0129_001-X.markers.yaml, hash: 'sha256:58c73875ec8c21a44740ab5fd0b565f73545992532cca022010ab955b0f075d3'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6q0129_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 6408
+  label: 寶鏡三昧本義
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0129_X_001-mulu-1
+    span:
+    - body
+    - 6
+    - 6
+  label: 前言
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0129_X_001-mulu-2
+    span:
+    - body
+    - 331
+    - 331
+  label: 寶鏡三昧圖說
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0129_X_001-mulu-3
+    span:
+    - body
+    - 621
+    - 621
+  label: 正偏回互圖說
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0129_X_001-mulu-4
+    span:
+    - body
+    - 901
+    - 901
+  label: 三疊分卦圖說
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0129_X_001-mulu-5
+    span:
+    - body
+    - 1274
+    - 1274
+  label: 五變成位圖說
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0129_X_001-mulu-6
+    span:
+    - body
+    - 1861
+    - 1861
+  label: 二喻顯法圖說
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0129_X_001-mulu-7
+    span:
+    - body
+    - 3338
+    - 3338
+  label: 六爻攝義圖說
+  type: mulu
+  level: 1
+hash: sha256:f789b2da45b1fb808eaafc99c86e33c6bf31dcf98e288e3ad357993faa3208b4

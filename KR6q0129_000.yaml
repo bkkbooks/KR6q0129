@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6q0129/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 寶鏡三昧本義
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X63/X63n1237.xml
+    old_id: X63n1237
+hash: sha256:62215a79c0715b7bd1992bec7ea5315319d5c65c677308de37e3953f94c02494

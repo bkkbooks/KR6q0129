@@ -1,0 +1,112 @@
+canonical_identifier: bkk:krp/KR6q0129/v1
+canonical_location: https://kanripo.org/bkk/KR6q0129/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 寶鏡三昧本義
+  identifiers:
+    alt_id:
+    - X63n1237
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X63/X63n1237.xml
+    old_id: X63n1237
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6q0129_000.yaml, hash: 'sha256:62215a79c0715b7bd1992bec7ea5315319d5c65c677308de37e3953f94c02494'}
+  - {seq: 1, filename: KR6q0129_001.yaml, hash: 'sha256:d9cc8e71863c53f257d82a2b4fddb927fd8bdf6148217bf0d3a5f7d605575239'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6q0129_001.markers.yaml, hash: 'sha256:e63e7488951b0e331310b408151927edaab283c86a5a953e654e8cb0a6692af0'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6q0129_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 6408
+  label: 寶鏡三昧本義
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0129_X_001-mulu-1
+    span:
+    - body
+    - 6
+    - 6
+  label: 前言
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0129_X_001-mulu-2
+    span:
+    - body
+    - 331
+    - 331
+  label: 寶鏡三昧圖說
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0129_X_001-mulu-3
+    span:
+    - body
+    - 621
+    - 621
+  label: 正偏回互圖說
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0129_X_001-mulu-4
+    span:
+    - body
+    - 901
+    - 901
+  label: 三疊分卦圖說
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0129_X_001-mulu-5
+    span:
+    - body
+    - 1274
+    - 1274
+  label: 五變成位圖說
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0129_X_001-mulu-6
+    span:
+    - body
+    - 1861
+    - 1861
+  label: 二喻顯法圖說
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0129_X_001-mulu-7
+    span:
+    - body
+    - 3338
+    - 3338
+  label: 六爻攝義圖說
+  type: mulu
+  level: 1
+hash: sha256:caffb2d5902186885a8799046144b6bb7fd1850c9be58d6108616065cc4cc63c
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

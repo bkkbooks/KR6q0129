@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6q0129/v1
 canonical_location: https://kanripo.org/bkk/KR6q0129/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 寶鏡三昧本義
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6q0129_000.yaml, hash: 'sha256:62215a79c0715b7bd1992bec7ea5315319d5c65c677308de37e3953f94c02494'}
-  - {seq: 1, filename: KR6q0129_001.yaml, hash: 'sha256:a234aefe7d201f6eb005e493d55e08cf23101f558d874aa93f8f603bb2e846d6'}
+  - {seq: 1, filename: KR6q0129_001.yaml, hash: 'sha256:60e6c8ad5d61eaf3d90e445ca2efc2dbce9738a1183160798829261d6d6aab2b'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6q0129_000.markers.yaml, hash: 'sha256:0e704949580a64c7e40fd21a5e85513fb79607b48e651b2ebbdde226de91057d'}
-  - {seq: 1, role: markers, filename: assets/KR6q0129_001.markers.yaml, hash: 'sha256:7418db381384b94b36ce55f670e260339b80059575346a3a51f8fb3f560dd766'}
+  - {seq: 1, role: markers, filename: assets/KR6q0129_001.markers.yaml, hash: 'sha256:94fb4494cb2c86ad11f21b739e791fbcacf974418c395ba68f4e72b9674ef94c'}
 table_of_contents:
 - ref:
     seq: 1
@@ -107,4 +107,7 @@ table_of_contents:
   label: 六爻攝義圖說
   type: mulu
   level: 1
-hash: sha256:c1b11d960bc13657cdb31b3c197528788d0ba52ac0413e1ecb51df9fb4922443
+hash: sha256:a261cbb9de37d571f164e108ab4327b59b34a3201bc3a1b788e8d5b115593cde
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
